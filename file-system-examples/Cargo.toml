@@ -1,0 +1,14 @@
+[package]
+name = "file-system-examples"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+memmap2 = "0.9.12"
+notify = "9.0.0"
+notify-debouncer-full = "0.8.0"
+same-file = "1.0.6"
+tempfile = "3.27.0"
+walkdir = "2.5.1"
+which = "8.0.6"
