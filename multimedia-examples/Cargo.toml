@@ -1,0 +1,11 @@
+[package]
+name = "multimedia-examples"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+exif = "0.0.1"
+image = "0.25.10"
+rodio = "0.23.0"
+symphonia = "0.6.1"
